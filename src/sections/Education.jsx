@@ -1,14 +1,14 @@
 const education = [
-  ['Desarrollador Junior Java Full Stack', 'Generation Chile · Bootcamp', 'Ago 2026 · 14 semanas'],
-  ['Analista Programador', 'CFT INACAP Santiago Sur', 'Ago 2018 · 5 semestres'],
+  ['Analista Programador', 'CFT INACAP Santiago Sur', 'Titulación: noviembre 2025'],
+  ['Desarrollador Junior Java Full Stack', 'Generation Chile', 'Certificado: agosto 2026'],
 ]
 
 const courses = [
-  ['Google IT Automation with Python', 'Coursera'],
-  ['Master en JavaScript: Aprende JS, jQuery, Angular, NodeJS', 'Udemy'],
-  ['Testing & Quality Assurance: Guía para Pruebas de Software', 'Udemy'],
-  ['React y Firebase: Curso Completo, Práctico y desde Cero', 'Udemy'],
-  ['Ultimate Docker: guía de cero hasta despliegues', 'Udemy'],
+  ['Ultimate Docker: guía de cero hasta despliegues', 'Udemy', '5 horas', 'enero 2024'],
+  ['Google IT Automation with Python', 'Coursera', '6 meses', 'diciembre 2023'],
+  ['React y Firebase: Curso Completo, Práctico y desde Cero', 'Udemy', '26 horas', 'julio 2023'],
+  ['Testing & Quality Assurance: Guía para Pruebas de Software', 'Udemy', '11 horas', 'mayo 2022'],
+  ['Master en JavaScript: Aprende JS, jQuery, Angular, NodeJS', 'Udemy', '32 horas', 'marzo 2022'],
 ]
 
 export default function Education({ coursesOnly = false }) {
@@ -16,7 +16,7 @@ export default function Education({ coursesOnly = false }) {
     <section aria-labelledby="courses-title">
       <h2 id="courses-title">Cursos y certificaciones</h2>
       <ul className="cv-courses">
-        {courses.map(([title, provider]) => <li key={title}>{title} <span>· {provider}</span></li>)}
+        {courses.map(([title, provider, duration, date]) => <li key={title}>{title} <span>· {provider} · {duration} · {date}</span></li>)}
       </ul>
     </section>
   )

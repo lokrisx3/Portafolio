@@ -29,14 +29,14 @@ Los iconos tecnológicos de la portada se cargan desde Skill Icons y las tipogra
 
 ## Proyectos presentados
 
-| Proyecto                | Descripción                                                                                     |
-| ----------------------- | ----------------------------------------------------------------------------------------------- |
-| Visium                  | Plataforma de gestión para ópticas; participación como desarrollador Full Stack y Scrum Master. |
-| F29Downloader           | Aplicación de escritorio para automatizar la descarga de Formularios 29 desde el SII.           |
-| Pudutarot               | Extensión de Chrome para seleccionar cartas de tarot y consultar sus significados.              |
-| Sistema de tracking GPS | Funcionalidad de seguimiento GPS implementada para Automaster.                                  |
+| Proyecto                | Descripción                                                                                                                                  |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Visium                  | MVP para la gestión de pacientes de una clínica oftalmológica independiente (Generation Chile); participación como Scrum Master y desarrollador. |
+| F29Downloader           | Aplicación de escritorio freelance que automatiza la descarga del formulario F29 desde el SII para una contadora independiente (200 usuarios). |
+| Pudutarot               | Extensión publicada en Chrome Web Store con tiradas interactivas de tarot, creada como herramienta de difusión para una pyme.                 |
+| Sistema de tracking GPS | Proyecto académico de INACAP: Front-end de una plataforma de seguimiento GPS para una empresa de transporte de aceites automotrices.          |
 
-Este repositorio contiene el portafolio que presenta estos trabajos, no el código fuente de las cuatro aplicaciones.
+Este repositorio contiene el portafolio que presenta estos trabajos, no el código fuente de las cuatro aplicaciones. El contenido profesional se mantiene alineado con el CV de `docs/CV Cristian Fritz Sepulveda.pdf`.
 
 ## Desarrollo local
 

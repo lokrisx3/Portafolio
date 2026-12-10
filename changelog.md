@@ -4,6 +4,18 @@ Registro histórico de cambios del proyecto generado a partir del historial de c
 
 ---
 
+## [2026-12-10] — Actualización de Contenido según CV
+
+### Modificado / Corregido
+- **Perfil profesional** (`About.jsx`, `ProfessionalAbout.jsx`): Experiencia ajustada a "más de 4 años en diferentes áreas de TI", nuevo texto de perfil (titulación en INACAP, venta del primer software y publicación de la primera extensión de Chrome) y tarjetas de fortalezas renovadas (*Soporte y colaboración* reemplaza a *Gestión de incidencias*).
+- **Experiencia laboral**: Generation Chile como *Desarrollador Junior Java Full Stack* (equipo de 7 personas, MVP para una clínica oftalmológica); Atentus con 7 plataformas de observabilidad, dashboards, code reviews y pull requests; soporte y automatización QA con monitoreo sintético; pruebas funcionales en la plataforma del SII en RAC Consultores. Se agregan modalidad de trabajo y stack por cargo en Modo CV.
+- **Proyectos** (`Projects.jsx`): Descripciones, tipos y periodos actualizados; F29Downloader como desarrollo freelance comercializado (200 usuarios), Pudutarot como herramienta de difusión para una pyme y Tracking GPS como proyecto académico de INACAP. Se agregan enlaces a GitHub de F29Downloader y Pudutarot, con soporte para múltiples enlaces por proyecto (`.project-links`).
+- **Formación y cursos** (`Education.jsx`): Fechas de titulación (INACAP, noviembre 2025) y certificación (Generation Chile, agosto 2026), además de duración y fecha de cada curso.
+- **Habilidades** (`Skills.jsx`, `TechSymbol.jsx`): Se incorporan Flask, MaterialUI, JSON, XML, *Autodidacta* e *Inglés intermedio (B1)*; categorías del Modo CV alineadas con el CV e iconos nuevos para Flask, MaterialUI, .NET y SQLite.
+- **Documentación** (`README.md`): Tabla de proyectos actualizada.
+
+---
+
 ## [2026-11-12 a 2026-11-25] — Scroll Suave con Lenis, Superposición de Secciones y Documentación
 
 ### Agregado

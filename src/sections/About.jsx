@@ -59,7 +59,7 @@ function About({ fiestas, lite = false }) {
         <h1 id="about-title"><Typewriter text={'CRISTIAN FRITZ\nSEPÚLVEDA'} delay={360} speed={26} /><span className="cursor" aria-hidden="true" /></h1>
         <p className="about-role"><Typewriter text="DESARROLLADOR FULL STACK" delay={450} /><br /><span><Typewriter text="ANALISTA PROGRAMADOR" delay={650} /></span></p>
         <p className="about-description">
-          <Typewriter text={'Más de 5 años de experiencia profesional en TI,\ncon foco en desarrollo de software, automatización,\nmonitoreo y QA de aplicaciones web.'} delay={800} speed={6} />
+          <Typewriter text={'Más de 4 años de experiencia en diferentes áreas de TI,\ncon foco en desarrollo web y de escritorio,\npruebas funcionales y automatizadas.'} delay={800} speed={6} />
         </p>
 
         <div className="hero-tech-strip">

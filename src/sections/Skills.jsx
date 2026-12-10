@@ -3,32 +3,34 @@ const skillGroups = [
     number: '01',
     title: 'DESARROLLO',
     description: 'Lenguajes, frameworks y bases de datos.',
-    skills: ['JavaScript', 'React', 'Java', 'Spring Boot', 'Python', 'Django', 'C#', 'PHP', 'HTML', 'CSS', 'Bootstrap', 'PostgreSQL', 'MySQL'],
+    skills: ['Java', 'JavaScript', 'Python', 'C#', 'PHP', 'HTML', 'CSS', 'React', 'Spring Boot', 'Django', 'Flask', 'Bootstrap', 'MaterialUI', 'PostgreSQL', 'MySQL'],
     accent: 'purple',
   },
   {
     number: '02',
     title: 'CALIDAD',
     description: 'Automatización, pruebas y herramientas de desarrollo.',
-    skills: ['Selenium', 'Playwright', 'Testing', 'Git', 'GitHub', 'Docker', 'Linux', 'Jira', 'IA generativa'],
+    skills: ['Selenium', 'Playwright', 'Pruebas funcionales', 'Git', 'GitHub', 'Docker', 'Linux', 'Jira'],
     accent: 'cyan',
   },
   {
     number: '03',
     title: 'FORMA DE TRABAJAR',
     description: 'Conceptos técnicos, metodologías y habilidades de colaboración.',
-    skills: ['API REST', 'CRUD', 'OOP', 'MVC', 'Responsive Design', 'Scrum', 'Metodologías ágiles', 'Trabajo en equipo', 'Comunicación', 'Adaptabilidad', 'Asertividad', 'Creatividad'],
+    skills: ['API REST', 'JSON', 'XML', 'CRUD', 'POO', 'MVC', 'Responsive Design', 'Scrum', 'Metodologías ágiles', 'Trabajo en equipo', 'Comunicación', 'Autodidacta', 'Adaptabilidad', 'Asertividad', 'Creatividad', 'Inglés intermedio (B1)'],
     accent: 'green',
   },
 ]
 
 const cvSkillGroups = [
-  ['Frontend', ['JavaScript', 'React', 'HTML', 'CSS', 'Bootstrap']],
-  ['Backend y bases de datos', ['Java', 'Spring Boot', 'Python', 'Django', 'C#', 'PHP', 'PostgreSQL', 'MySQL']],
-  ['Automatización y calidad', ['Selenium', 'Playwright', 'Pruebas de software', 'Gestión de incidencias con Jira']],
-  ['Herramientas', ['Git', 'GitHub', 'Docker', 'Linux', 'IA generativa']],
-  ['Prácticas de desarrollo', ['API REST', 'CRUD', 'Programación orientada a objetos', 'MVC', 'Diseño adaptable']],
-  ['Colaboración', ['Scrum', 'Metodologías ágiles', 'Trabajo en equipo', 'Comunicación', 'Adaptabilidad', 'Asertividad', 'Creatividad']],
+  ['Lenguajes', ['Java', 'JavaScript', 'Python', 'C#', 'PHP', 'HTML', 'CSS']],
+  ['Frameworks y librerías', ['ReactJS', 'Spring Boot', 'Django', 'Bootstrap', 'Flask', 'MaterialUI']],
+  ['Bases de datos', ['PostgreSQL', 'MySQL']],
+  ['Automatización y QA', ['Selenium', 'Playwright', 'Pruebas funcionales']],
+  ['Herramientas y entornos', ['Git', 'GitHub', 'Docker', 'Linux', 'Jira']],
+  ['Conceptos y metodologías', ['API REST', 'JSON', 'XML', 'Scrum', 'CRUD', 'Programación orientada a objetos', 'MVC', 'Diseño adaptable']],
+  ['Habilidades blandas', ['Trabajo en equipo', 'Comunicación', 'Autodidacta', 'Adaptabilidad', 'Asertividad', 'Creatividad', 'Metodologías ágiles']],
+  ['Idiomas', ['Inglés intermedio (B1)']],
 ]
 
 function Skills({ lite = false }) {

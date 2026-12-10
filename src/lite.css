@@ -360,6 +360,11 @@
   font-size: .85em;
 }
 
+#inicio.portfolio-lite .project-links {
+  gap: 0 16px;
+  margin-top: 0;
+}
+
 #inicio.portfolio-lite .skills-grid {
   display: grid;
   grid-template-columns: 1fr;
